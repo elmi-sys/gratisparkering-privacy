@@ -3,132 +3,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personvernerklæring — Gratis Parkering Oslo</title>
+    <title>Personvernerklæring | Parkering Oslo</title>
+    <meta name="description" content="Hva appen Parkering Oslo lagrer, hva den sender og henter, og hva du kan kreve. Ingen konto, ingen reklame og ingen sporing.">
+    <link rel="canonical" href="https://gratisparkeringoslo.no/">
+    <meta name="apple-itunes-app" content="app-id=6762060975">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nb_NO">
+    <meta property="og:title" content="Personvernerklæring | Parkering Oslo">
+    <meta property="og:description" content="Hva appen Parkering Oslo lagrer, hva den sender og henter, og hva du kan kreve.">
+    <meta property="og:url" content="https://gratisparkeringoslo.no/">
+    <meta property="og:image" content="https://gratisparkeringoslo.no/img/ikon.png">
+    <link rel="icon" href="img/ikon-192.png">
+    <link rel="apple-touch-icon" href="img/ikon-192.png">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --green: #0B7A47;
+            --green-soft: #EEF7F2;
+            --text: #1A1A1A;
+            --muted: #555;
+        }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             line-height: 1.6;
-            color: #1a1a1a;
-            background: #fafafa;
-            padding: 20px;
+            color: var(--text);
+            background: #FAFAFA;
+            -webkit-text-size-adjust: 100%;
         }
-        .container {
-            max-width: 680px;
-            margin: 40px auto;
-            background: white;
-            border-radius: 16px;
-            padding: 40px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        main { max-width: 760px; margin: 0 auto; padding: 24px 20px 48px; }
+        a { color: var(--green); }
+        .crumbs { font-size: 14px; color: var(--muted); }
+        .crumbs a { text-decoration: none; }
+        header { padding: 16px 0 0; }
+        h1 { font-size: 34px; line-height: 1.2; margin-bottom: 10px; }
+        .lead { font-size: 19px; color: var(--muted); }
+        .updated { font-size: 14px; color: var(--muted); margin-top: 10px; }
+        section { background: #FFF; border-radius: 16px; padding: 28px; margin-top: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+        h2 { font-size: 23px; line-height: 1.3; margin-bottom: 12px; }
+        ul { padding-left: 22px; margin-top: 10px; }
+        li { margin-bottom: 8px; }
+        p + p, ul + p { margin-top: 10px; }
+        .contact { background: var(--green-soft); box-shadow: none; }
+        .contact .mail { font-size: 19px; font-weight: 600; overflow-wrap: anywhere; }
+        footer { text-align: center; margin-top: 36px; font-size: 14px; color: #666; }
+        footer a { text-decoration: none; margin: 0 8px; display: inline-block; padding: 6px 0; }
+        @media (max-width: 520px) {
+            h1 { font-size: 28px; }
+            .lead { font-size: 17px; }
+            section { padding: 22px; }
         }
-        h1 {
-            font-size: 28px;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        .date {
-            color: #888;
-            font-size: 14px;
-            margin-bottom: 32px;
-        }
-        h2 {
-            font-size: 18px;
-            font-weight: 600;
-            margin-top: 28px;
-            margin-bottom: 12px;
-        }
-        p, li {
-            font-size: 15px;
-            color: #444;
-            margin-bottom: 8px;
-        }
-        ul {
-            padding-left: 20px;
-            margin-bottom: 16px;
-        }
-        .footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-            font-size: 13px;
-            color: #999;
-        }
-        a { color: #16a34a; }
     </style>
 </head>
 <body>
-    <div class="container">
+<main>
+    <p class="crumbs"><a href="gratis-parkering-oslo.html">Gratis parkering i Oslo</a> › Personvern</p>
+    <header>
         <h1>Personvernerklæring</h1>
-        <p class="date">Sist oppdatert: 19. april 2026</p>
+        <p class="lead">Parkering Oslo har ingen konto, ingen reklame og ingen sporing. Det meste blir på telefonen din.</p>
+        <p class="updated">Sist oppdatert 27. desember 2026. Gjelder appen Parkering Oslo for iPhone og nettstedet gratisparkeringoslo.no.</p>
+    </header>
 
-        <p>Gratis Parkering Oslo («appen») er utviklet av Youssef El Meziani. Denne personvernerklæringen forklarer hvordan appen samler, bruker og beskytter informasjon. Appen krever ingen konto, e-post eller navn — all innsamling er minimal og anonym.</p>
-
-        <h2>Hvilke data samler vi?</h2>
+    <section>
+        <h2>Det som bare ligger på telefonen din</h2>
         <ul>
-            <li><strong>Posisjonsdata (presis lokasjon)</strong> — brukes for å vise parkeringsplasser i nærheten og for adresseoppslag. Posisjonen sendes ikke til våre servere, men sendes til Apples karttjenester (MapKit/CLGeocoder) for å omsette koordinater til adresser. Posisjonen lagres ikke permanent.</li>
-            <li><strong>Innsendte forslag</strong> — hvis du sender inn en ny parkeringsplass eller feilmelding, lagres koordinater, tidsregler, beskrivelse og eventuelt bilde. Hver innsending knyttes til en anonym bruker-ID (tilfeldig UUID) som genereres på din enhet. Vi samler ikke inn e-post, navn eller telefonnummer.</li>
-            <li><strong>Bekreftelser («Stemmer dette?»)</strong> — når du bekrefter en parkeringsplass, lagres en tilfeldig enhets-ID sammen med plass-ID-en og tidspunkt. Dette forhindrer dobbeltstemming og er ikke koblet til personlig identitet.</li>
-            <li><strong>Bilder av parkeringsskilt</strong> — hvis du velger å legge ved bilde, lastes det opp til vår skylagring og knyttes til din anonyme bruker-ID. Tekst-gjenkjenning (OCR) skjer lokalt på enheten før eventuell opplasting.</li>
-            <li><strong>Frivillige tips</strong> — hvis du støtter utvikleren gjennom kjøp i appen, behandles transaksjonen utelukkende av Apple (StoreKit). Vi mottar aldri kortinformasjon eller navn.</li>
+            <li>hvor bilen står, når du parkerte, tidsgrensen og påminnelsen</li>
+            <li>plasser og steder du har lagret eller søkt etter</li>
+            <li>det du har valgt under «Bil og kort», for eksempel beboerkort eller HC-kort</li>
+            <li>innstillingene dine, og telefonens egen oversikt over det du har sendt inn og bekreftet</li>
+            <li>en kopi av plassene, rettelsene og prisene, så kartet også virker uten nett</li>
         </ul>
+        <p>Dette sendes ikke til oss. Det forsvinner når du sletter appen. Tar du sikkerhetskopi av iPhonen, kan noe av det ligge der også. Påminnelsene lages på telefonen, uten noen server.</p>
+    </section>
 
-        <h2>Hva vi IKKE samler inn</h2>
+    <section>
+        <h2>Posisjonen din</h2>
+        <p>Appen bruker posisjonen til å vise plasser nær deg og til å huske hvor bilen står. Den lagrer bare stedet der bilen står, og det ligger på telefonen. Posisjonen sendes ikke til våre servere. Appen virker også hvis du sier nei til posisjon.</p>
+        <p>Kartet, søket og adressene kommer fra Apple. Apple får derfor det du søker etter, og hvilken del av kartet du ser på. Når appen slår opp adressen til bilen eller til en plass, får Apple det stedet. Velger du Apple Kart eller Google Maps for å finne veien, får den appen stedet du skal til.</p>
+    </section>
+
+    <section>
+        <h2>Det du sender inn</h2>
+        <p>Dette sendes bare når du selv trykker på knappen:</p>
         <ul>
-            <li>Ingen e-post, navn, telefonnummer eller kontoinformasjon.</li>
-            <li>Ingen analyseverktøy, sporingspiksler eller reklame-SDK-er.</li>
-            <li>Ingen krasjrapportering eller diagnostikkdata.</li>
-            <li>Ingen Apple reklame-ID (IDFA).</li>
+            <li><strong>Et forslag eller en feilmelding:</strong> hvor plassen ligger, hva slags plass det er eller hva som er feil, hvor mange biler det er plass til, tidene, det du skriver, bildet hvis du legger ved et, og når du sendte det. Appen leser skiltet på telefonen. Bildet brukes bare til å kontrollere parkeringsregler.</li>
+            <li><strong>«Ja, dette stemmer»:</strong> hvilken plass det gjelder, og når.</li>
         </ul>
+        <p>Sammen med dette lagres tilfeldige numre som er laget på telefonen din. De er ikke koblet til navnet ditt eller Apple-kontoen din. De hindrer at noen telles to ganger, og at én telefon sender inn for mye. Appen spør aldri om navn, e-postadresse eller telefonnummer.</p>
+        <p>Et menneske ser over forslagene. Blir et forslag godkjent, endrer det kartet for alle. Da kan andre lese stedet, tidene og det du skrev, og se bildet. Bekreftelsene kan også leses av andre. Numrene kan ikke det.</p>
+        <p>Bildet får en tilfeldig nettadresse. Den som kjenner adressen, kan åpne bildet, men andre får den bare hvis forslaget blir godkjent. Unngå å ta bilder der personer eller bilskilt er med.</p>
+        <p>Skriver du til oss på e-post, får vi adressen din og det du skriver. Vi bruker det bare til å svare deg og rette feil.</p>
+    </section>
 
-        <h2>Hvordan brukes dataen?</h2>
+    <section>
+        <h2>Det appen henter</h2>
+        <p>Appen henter plassene fra Oslo kommunes karttjeneste, og rettelser og priser fra databasen vår hos Supabase. Åpner du en plass, spør den databasen hvor mange som har bekreftet den. Spørsmålet sier hvilken plass det gjelder, men ikke hvem du er eller hvor du er.</p>
+        <p>Tjenestene ser likevel IP-adressen telefonen spør fra, språket på telefonen og hvilken versjon av appen og iOS du har. Slik er det alltid på nettet. Vi lagrer det ikke i databasen, men det kan stå en kort tid i den tekniske loggen hos Supabase.</p>
+    </section>
+
+    <section>
+        <h2>Hvem som behandler opplysningene</h2>
         <ul>
-            <li>Posisjonsdata brukes for å vise kartet og finne parkering nær deg.</li>
-            <li>Innsendte forslag og bekreftelser gjennomgås og brukes til å forbedre appen for alle brukere.</li>
-            <li>Bilder brukes for å verifisere parkeringsregler.</li>
-            <li>Vi selger aldri data til tredjeparter.</li>
+            <li><strong>Youssef El Meziani</strong> i Oslo lager appen og er ansvarlig for opplysningene (behandlingsansvarlig).</li>
+            <li><strong>Supabase</strong> lagrer det du sender inn, og gir appen rettelser og priser. Databasen ligger i Irland, altså i EU. Les <a href="https://supabase.com/privacy">personvernerklæringen til Supabase</a>.</li>
+            <li><strong>Apple</strong> står for kartet, søket og kjøp i appen. Støtter du appen, får vi aldri navnet ditt eller noe om kortet ditt. Apple gir oss samlede tall for nedlastinger og bruk. Har du slått på «Del med apputviklere» på iPhonen, kan Apple også sende oss krasjinformasjon, uten navn. Les <a href="https://www.apple.com/legal/privacy/no/">Apples retningslinjer for personvern</a>.</li>
+            <li><strong>Oslo kommune</strong> leverer plassene som åpne data, under Norsk lisens for offentlige data (NLOD). Appen sender ingenting om deg dit.</li>
+            <li><strong>GitHub</strong> viser dette nettstedet, og lagrer IP-adressen til dem som besøker det, av hensyn til sikkerheten. Nettstedet har ingen informasjonskapsler og ingen analyseverktøy. Lenkene til App Store har en kode som viser hvilken side de sto på, ikke hvem som trykket.</li>
         </ul>
+        <p>Appen har ingen reklame, ingen analyseverktøy og ingen egen krasjrapportering. Den bruker ikke Apples reklame-ID. Vi selger aldri data til noen.</p>
+    </section>
 
-        <h2>Tredjeparter</h2>
+    <section>
+        <h2>Hvorfor vi har lov, og hvor lenge det lagres</h2>
+        <p>Det du sender inn, brukes til å rette kartet og til å hindre misbruk. Grunnlaget er en berettiget interesse (personvernforordningen artikkel 6 nr. 1 bokstav f).</p>
+        <p>Forslag, bilder og bekreftelser lagres så lenge appen er i drift, eller til du ber oss slette dem. Bilder kan slettes når forslaget er behandlet.</p>
+    </section>
+
+    <section>
+        <h2>Det du kan kreve</h2>
         <ul>
-            <li><strong>Oslo kommune</strong> — parkeringsdata hentes fra Oslo kommunes åpne API-er under Norsk lisens for offentlige data (NLOD). Appen sender ingen personlig data til Oslo kommune.</li>
-            <li><strong>Apple MapKit / CLGeocoder</strong> — brukes for kart, adressesøk og å omsette koordinater til adresser. Underlagt <a href="https://www.apple.com/legal/privacy/">Apples personvernpolicy</a>.</li>
-            <li><strong>Apple StoreKit</strong> — håndterer alle kjøp i appen (frivillige tips). Underlagt <a href="https://www.apple.com/legal/privacy/">Apples personvernpolicy</a>.</li>
-            <li><strong>Supabase</strong> — brukes for lagring av innsendte forslag, bekreftelser og bilder. Data lagres i EU. Underlagt <a href="https://supabase.com/privacy">Supabase sin personvernpolicy</a>.</li>
+            <li>Du kan be om å se, rette eller slette det du har sendt inn, og protestere mot at vi bruker det. Skriv hvilken plass det gjelder, og omtrent når du sendte det, så vi finner det.</li>
+            <li>Du kan når som helst slette appen og alt den har lagret på telefonen.</li>
+            <li>Du kan slå av posisjon, kamera og varsler i Innstillinger på iPhonen.</li>
+            <li>Er du uenig i svaret fra oss, kan du klage til <a href="https://www.datatilsynet.no/om-datatilsynet/kontakt-oss/klage-til-datatilsynet/">Datatilsynet</a>.</li>
         </ul>
+    </section>
 
-        <h2>Lokal data på enheten din</h2>
-        <p>Følgende lagres kun lokalt på din iPhone og sendes aldri til noen server:</p>
-        <ul>
-            <li>Din aktive parkering (hvor du har parkert bilen) og alarminnstillinger.</li>
-            <li>Antall bidrag og førstegangs-bidragsdato.</li>
-            <li>Cache av parkeringsdata fra Oslo kommune.</li>
-            <li>Onboarding-status og lokale bekreftelser.</li>
-        </ul>
+    <section class="contact">
+        <h2>Spørsmål om personvern?</h2>
+        <p class="mail"><a href="mailto:youssefelm@icloud.com">youssefelm@icloud.com</a></p>
+        <p>Endres noe viktig, oppdaterer vi denne siden. Datoen øverst viser når det sist skjedde.</p>
+    </section>
 
-        <h2>Lokale varsler</h2>
-        <p>Appen bruker lokale varsler (ikke push-varsler) for å minne deg på parkering. Disse behandles helt på din enhet og involverer ingen server.</p>
-
-        <h2>Dine rettigheter</h2>
-        <p>Du kan når som helst:</p>
-        <ul>
-            <li>Slette appen og all lokal data fra din enhet.</li>
-            <li>Be om sletting av innsendte forslag eller bilder ved å kontakte oss.</li>
-            <li>Trekke tilbake tillatelser (kamera, posisjon) i iOS-innstillingene.</li>
-            <li>Be om innsyn i hvilke data vi har lagret om din anonyme bruker-ID.</li>
-        </ul>
-
-        <h2>Oppbevaringstid</h2>
-        <p>Innsendte forslag og bekreftelser oppbevares så lenge appen er i drift, eller til du ber oss om sletting. Bilder kan slettes fra skylagringen etter verifisering.</p>
-
-        <h2>Endringer</h2>
-        <p>Vi kan oppdatere denne personvernerklæringen. Vesentlige endringer vil bli kommunisert via appen.</p>
-
-        <h2>Kontakt</h2>
-        <p>Spørsmål om personvern? Kontakt oss på <a href="mailto:youssefelm@icloud.com">youssefelm@icloud.com</a>.</p>
-
-        <div class="footer">
-            <p>Gratis Parkering Oslo — Youssef El Meziani — Oslo, Norge</p>
-        </div>
-    </div>
+    <footer>
+        <p><a href="https://apps.apple.com/no/app/id6762060975">App Store</a><a href="gratis-parkering-oslo.html">Gratis parkering i Oslo</a><a href="support.html">Hjelp og kontakt</a></p>
+        <p style="margin-top:8px">© 2026 Youssef El Meziani</p>
+    </footer>
+</main>
 </body>
 </html>

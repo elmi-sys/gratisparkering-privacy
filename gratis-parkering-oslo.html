@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gratis parkering i Oslo – se hvor du kan parkere uten avgift | Parkering Oslo</title>
-    <meta name="description" content="Se hvor du kan parkere gratis i Oslo akkurat nå. Appen Parkering Oslo viser over 15 000 gateparkeringsplasser fra Oslo kommunes åpne data, med tider og regler. Gratis, uten reklame og uten innlogging.">
+    <meta name="description" content="Se hvor du kan parkere gratis i Oslo akkurat nå. Gratis app for iPhone, med tider, regler og anslått pris fra Oslo kommunes åpne data. Uten reklame.">
     <link rel="canonical" href="https://gratisparkeringoslo.no/gratis-parkering-oslo.html">
     <meta name="apple-itunes-app" content="app-id=6762060975, affiliate-data=ct=nett-hovedside&amp;pt=128772164">
     <meta property="og:type" content="website">
@@ -23,7 +23,7 @@
         "operatingSystem": "iOS",
         "applicationCategory": "TravelApplication",
         "description": "Viser hvor du kan parkere uten avgift i Oslo akkurat nå, ut fra Oslo kommunes åpne data.",
-        "url": "https://apps.apple.com/no/app/id6762060975",
+        "url": "https://apps.apple.com/no/app/parkering-oslo/id6762060975",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NOK" }
     }
     </script>
@@ -41,6 +41,7 @@
             line-height: 1.6;
             color: var(--text);
             background: #FAFAFA;
+            -webkit-text-size-adjust: 100%;
         }
         main { max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; }
         header { text-align: center; padding: 24px 0 8px; }
@@ -82,8 +83,8 @@
         .places { columns: 2; column-gap: 24px; }
         .places li { break-inside: avoid; }
         @media (max-width: 520px) { .places { columns: 1; } }
-        footer { text-align: center; margin-top: 36px; font-size: 14px; color: #777; }
-        footer a { color: var(--green); text-decoration: none; margin: 0 8px; }
+        footer { text-align: center; margin-top: 36px; font-size: 14px; color: #666; }
+        footer a { color: var(--green); text-decoration: none; margin: 0 8px; display: inline-block; padding: 6px 0; }
         a { color: var(--green); }
         @media (max-width: 520px) {
             h1 { font-size: 28px; }
@@ -100,47 +101,54 @@
         <img src="img/ikon-192.png" alt="" width="96" height="96">
         <h1>Gratis parkering i Oslo</h1>
         <p class="lead">Parkering Oslo er en app for iPhone som viser hvor du kan parkere uten avgift i Oslo, akkurat nå. Den er gratis, uten reklame og uten innlogging.</p>
-        <a class="cta" href="https://apps.apple.com/app/apple-store/id6762060975?pt=128772164&amp;ct=nett-hovedside&amp;mt=8">Last ned i App Store</a>
+        <a class="cta" href="https://apps.apple.com/no/app/parkering-oslo/id6762060975?pt=128772164&amp;ct=nett-hovedside&amp;mt=8">Last ned i App Store</a>
         <p class="note">Bare for Oslo, og bare for iPhone.</p>
     </header>
 
     <div class="shots" aria-label="Bilder fra appen">
-        <img src="img/01-kart.jpg" alt="Kartet viser nærmeste plass uten avgift, hvor langt det er og hvor lenge den er avgiftsfri." width="460" height="1000" loading="lazy">
-        <img src="img/03-plass.jpg" alt="En plass viser når den koster, og når den er avgiftsfri." width="460" height="1000" loading="lazy">
-        <img src="img/02-laaseskjerm.jpg" alt="Tiden bilen kan stå, vises på låseskjermen." width="460" height="1000" loading="lazy">
+        <img src="img/kart-2-5-4.jpg" alt="Kartet viser nærmeste plass uten avgift og hvor langt det er." width="460" height="1000" loading="lazy">
+        <img src="img/plass-2-5-4.jpg" alt="En plass viser tidene for hele uka og et prisanslag." width="460" height="1000" loading="lazy">
+        <img src="img/laaseskjerm-2-5-4.jpg" alt="Tiden bilen kan stå, vises på låseskjermen." width="460" height="1000" loading="lazy">
     </div>
 
     <section>
         <h2>Hvordan finner jeg gratis parkering i Oslo?</h2>
         <p>Mange gateparkeringsplasser i Oslo er gratis noen timer og koster penger eller er forbudt andre timer. Det står på skiltet, men det er ikke lett å vite hvilken gate som er gratis akkurat nå.</p>
-        <p>Parkering Oslo viser over 15 000 gateparkeringsplasser fra Oslo kommunes åpne data. Hver plass får farge etter hva som gjelder i øyeblikket:</p>
+        <p>Parkering Oslo viser gateparkeringen i Oslo fra Oslo kommunes åpne data. Hver plass får farge etter hva som gjelder i øyeblikket:</p>
         <ul class="states">
             <li><strong>Gratis nå</strong> Parkering er tillatt og gratis akkurat nå.</li>
             <li><strong>Avgift nå</strong> Det koster penger å parkere her nå.</li>
             <li><strong>Forbudt nå</strong> Parkering er ikke tillatt her nå.</li>
             <li><strong>Sjekk skiltet</strong> Dataene sier ikke hva som gjelder her nå. Det gjør skiltet på stedet.</li>
         </ul>
+        <p>Kartet starter med plassene som er gratis nå. Velg «All parkering» øverst for å se resten.</p>
         <p>Trykk på en plass for å se hvor lenge den er gratis, og hva som skjer etterpå.</p>
+    </section>
+
+    <section>
+        <h2>Når er det gratis å parkere i Oslo?</h2>
+        <p>Som regel om kvelden og natten, og hele dagen på søndager og helligdager. På nesten alle plassene med avgift betaler du bare kl. 09–20 mandag til lørdag. Noen P-plasser, for eksempel ved Huk og Folkemuseet på Bygdøy, koster penger på søndager også. Mange gateplasser er uten avgift hele uka, men noen har en tidsgrense eller parkering forbudt til visse tider. Tidene står på skiltet, og de kan være andre i nabogaten.</p>
+        <!-- vinter:start -->
+        <p>I vinter er det unntak: fra 5. januar til 31. mars 2027 er det midlertidig parkeringsforbud i noen trikkegater, også om kvelden og på søndager. Se strekningene på siden om <a href="nar-er-parkering-gratis-i-oslo.html">når det er gratis å parkere i Oslo</a>.</p>
+        <!-- vinter:slutt -->
+        <p><strong>Hva koster det ellers?</strong> De fleste stedene i indre by koster den første timen ca. 71 kr i 2026 og ca. 73 kr i 2027. I ytre by er det ca. 41 kr i 2026 og ca. 42 kr i 2027. Elbiler betaler omtrent halvparten. På lørdager koster det som regel bare ca. 1 kr timen i ytre by i 2026 og 2027, for alle biler. Dette er anslag etter Oslo kommunes priser. Hva du betaler, ser du på automaten eller i appen du betaler med.</p>
+        <p>Appen regner ut hva som gjelder på hver plass akkurat nå, og når det endrer seg, også på helligdager.</p>
+        <p class="sign"><strong>Det er alltid skiltet på stedet som gjelder.</strong> Appen bygger på kommunens data, og et skilt kan være endret siden. Ser du at noe er feil, kan du melde fra i appen.</p>
     </section>
 
     <section>
         <h2>Dette gjør appen</h2>
         <ul>
             <li><strong>Nærmeste plass uten avgift:</strong> ett trykk viser plassen, hvor langt det er, og hvor lenge den er gratis.</li>
-            <li><strong>Tiden på låseskjermen:</strong> se hvor lenge bilen kan stå, også i Dynamic Island, uten å åpne appen.</li>
+            <li><strong>Tiden på låseskjermen:</strong> tiden som er igjen, vises på låseskjermen og i Dynamic Island de siste timene.</li>
             <li><strong>Påminnelse i god tid:</strong> appen sier fra før plassen slutter å være gratis, eller før tidsgrensen fra skiltet er ute.</li>
             <li><strong>Parkering der du skal:</strong> søk etter et sted, og se plassene i gangavstand.</li>
+            <li><strong>Hva det koster:</strong> velg hvor lenge du skal stå, og se et anslag på prisen i Bil i Oslo og i EasyPark.</li>
+            <li><strong>Lading:</strong> se kommunens ladeplasser på kartet, og hvor mange biler som kan lade på hver av dem.</li>
             <li><strong>Dine faste plasser:</strong> lagre plasser og steder, og se med én gang hva som gjelder.</li>
             <li><strong>Widgeter og Siri:</strong> «Hvor står bilen min i Parkering Oslo».</li>
-            <li><strong>Hjelp til å rette feil:</strong> meld fra om en plass er feil, eller foreslå en ny, med bilde av skiltet.</li>
+            <li><strong>Hjelp til å rette feil:</strong> meld fra hvis noe er feil på en plass, eller foreslå en ny, med bilde av skiltet.</li>
         </ul>
-    </section>
-
-    <section>
-        <h2>Når er det gratis å parkere i Oslo?</h2>
-        <p>Det varierer fra gate til gate. Mange plasser med avgift er gratis utenfor avgiftstiden, for eksempel om kvelden eller på søndager og helligdager. Tidene står på skiltet, og de kan være andre i nabogaten. Noen plasser er gratis hele døgnet, noen har en tidsgrense, og i boligsoner gjelder egne regler.</p>
-        <p>Appen regner ut hva som gjelder på hver plass akkurat nå, og når det endrer seg, også på helligdager.</p>
-        <p class="sign"><strong>Det er alltid skiltet på stedet som gjelder.</strong> Appen bygger på kommunens data, og et skilt kan være endret siden. Ser du at noe er feil, kan du melde fra i appen.</p>
     </section>
 
     <!-- steder:start -->
@@ -154,34 +162,53 @@
             <li><a href="parkering-ullevaal-stadion.html">Ullevaal Stadion</a></li>
             <li><a href="parkering-sognsvann.html">Sognsvann</a></li>
             <li><a href="parkering-holmenkollen.html">Holmenkollen</a></li>
-            <li><a href="parkering-oslo-s.html">Oslo S</a></li>
+            <li><a href="parkering-oslo-s.html">Oslo S, Oslo City og Oslo Spektrum</a></li>
             <li><a href="parkering-aker-brygge.html">Aker Brygge og Tjuvholmen</a></li>
             <li><a href="parkering-grunerlokka.html">Grünerløkka</a></li>
             <li><a href="parkering-frognerparken.html">Frognerparken og Vigelandsparken</a></li>
             <li><a href="parkering-bygdoy.html">Bygdøy</a></li>
+            <li><a href="parkering-storo.html">Storo</a></li>
+            <li><a href="parkering-nydalen.html">Nydalen</a></li>
+            <li><a href="parkering-majorstuen.html">Majorstuen og Colosseum kino</a></li>
+            <li><a href="parkering-frogner.html">Frogner</a></li>
+            <li><a href="parkering-gronland.html">Grønland og politihuset</a></li>
+            <li><a href="parkering-youngstorget.html">Youngstorget</a></li>
+            <li><a href="parkering-nationaltheatret.html">Nationaltheatret, Oslo Konserthus og Rådhuset</a></li>
+            <li><a href="parkering-bislett.html">Bislett</a></li>
+            <li><a href="parkering-carl-berner.html">Carl Berner</a></li>
+            <li><a href="parkering-toyenbadet.html">Tøyenbadet</a></li>
+            <li><a href="parkering-helsfyr.html">Helsfyr</a></li>
+            <li><a href="parkering-skoyen.html">Skøyen</a></li>
+            <li><a href="parkering-roa.html">Røa</a></li>
+            <li><a href="parkering-oslo-legevakt.html">Oslo legevakt og Aker sykehus</a></li>
+            <li><a href="parkering-diakonhjemmet.html">Diakonhjemmet sykehus</a></li>
+            <li><a href="parkering-blindern.html">Blindern</a></li>
+            <li><a href="parkering-ekebergparken.html">Ekebergparken</a></li>
+            <li><a href="parkering-teknisk-museum.html">Teknisk museum</a></li>
+            <li><a href="parkering-manglerud.html">Manglerud</a></li>
         </ul>
-        <p style="margin-top:12px">Og <a href="beboerparkering-oslo.html">beboerparkering i Oslo, sone for sone</a>.</p>
+        <p style="margin-top:12px">Og <a href="beboerparkering-oslo.html">beboerparkering i Oslo, sone for sone</a>. Lurer du på søndager, lørdager eller høytider? Se <a href="nar-er-parkering-gratis-i-oslo.html">når det er gratis å parkere i Oslo</a>.</p>
     </section>
     <!-- steder:slutt -->
 
     <section>
         <h2>Spørsmål og svar</h2>
         <h3>Er appen gratis?</h3>
-        <p>Ja. Alt i appen er gratis å bruke, uten reklame og uten konto. Vil du støtte den, kan du gjøre det med et lite beløp i appen.</p>
+        <p>Ja. Alle funksjonene er gratis, uten reklame og uten konto. Vil du støtte appen, kan du gjøre det med et lite beløp i den.</p>
         <h3>Hvor kommer dataene fra?</h3>
         <p>Fra Oslo kommunes åpne data om gateparkering (Bymiljøetaten). Appen henter dem på nytt én gang i døgnet.</p>
         <h3>Gjelder appen utenfor Oslo?</h3>
         <p>Nei, bare i Oslo.</p>
         <h3>Finnes appen for Android?</h3>
-        <p>Nei, foreløpig bare for iPhone.</p>
+        <p>Nei, bare for iPhone.</p>
         <h3>Kan jeg få bot selv om appen sier gratis?</h3>
         <p>Ja, hvis skiltet på stedet sier noe annet. Appen viser hva kommunens data sier, men det er skiltet som gjelder.</p>
         <h3>Hva gjør appen med posisjonen min?</h3>
-        <p>Posisjonen brukes på telefonen til å vise plasser i nærheten og huske hvor bilen står. Den sendes ikke til våre servere, bare til Apples karttjeneste når en adresse slås opp. Les mer i <a href="index.html">personvernerklæringen</a>.</p>
+        <p>Posisjonen brukes på telefonen til å vise plasser i nærheten og huske hvor bilen står. Den sendes ikke til våre servere. Apples karttjeneste får den når en adresse slås opp, og kartappen du velger, får vite hvor bilen står når du vil ha veien dit. Les mer i <a href="index.html">personvernerklæringen</a>.</p>
     </section>
 
     <footer>
-        <p><a href="https://apps.apple.com/app/apple-store/id6762060975?pt=128772164&amp;ct=nett-hovedside&amp;mt=8">App Store</a><a href="support.html">Hjelp og kontakt</a><a href="index.html">Personvern</a></p>
+        <p><a href="https://apps.apple.com/no/app/parkering-oslo/id6762060975?pt=128772164&amp;ct=nett-hovedside&amp;mt=8">App Store</a><a href="support.html">Hjelp og kontakt</a><a href="index.html">Personvern</a></p>
         <p style="margin-top:8px">© 2026 Youssef El Meziani</p>
     </footer>
 </main>

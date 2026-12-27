@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hjelp og kontakt | Parkering Oslo</title>
-    <meta name="description" content="Svar på vanlige spørsmål om appen Parkering Oslo: meld en feil, foreslå en plass, få påminnelse i tide, priser, beboerkort og personvern.">
+    <meta name="description" content="Svar på vanlige spørsmål om appen Parkering Oslo: meld en feil, foreslå en plass, få påminnelse i tide, priser, lading, beboerkort, HC-kort og personvern.">
     <link rel="canonical" href="https://gratisparkeringoslo.no/support.html">
     <meta name="apple-itunes-app" content="app-id=6762060975">
     <meta property="og:type" content="website">
@@ -46,7 +46,7 @@
         .contact { background: var(--green-soft); box-shadow: none; }
         .contact .mail { font-size: 19px; font-weight: 600; overflow-wrap: anywhere; }
         footer { text-align: center; margin-top: 36px; font-size: 14px; color: #666; }
-        footer a { text-decoration: none; margin: 0 8px; }
+        footer a { text-decoration: none; margin: 0 8px; display: inline-block; padding: 6px 0; }
         @media (max-width: 520px) {
             h1 { font-size: 28px; }
             .lead { font-size: 17px; }
@@ -60,7 +60,7 @@
     <header>
         <h1>Hjelp og kontakt</h1>
         <p class="lead">Svar på vanlige spørsmål om Parkering Oslo, appen for iPhone som viser hvor du kan parkere uten avgift i Oslo.</p>
-        <p class="updated">Oppdatert 14. desember 2026, for versjon 2.5.1.</p>
+        <p class="updated">Oppdatert 27. desember 2026, for versjon 2.5.8.</p>
     </header>
 
     <section class="contact">
@@ -72,15 +72,21 @@
     <section>
         <h2>Kartet og tidene</h2>
         <h3>Skiltet sier noe annet enn appen. Hva gjelder?</h3>
-        <p>Det er alltid skiltet på stedet som gjelder. Appen bygger på kommunens data, og et skilt kan være endret siden de ble hentet.</p>
+        <p>Det er alltid skiltet på stedet som gjelder. Appen bygger på kommunens data, og et skilt kan være endret siden de ble hentet. Meld gjerne fra med «Meld en feil», så kan vi rette kartet.</p>
         <h3>Hvordan melder jeg en feil?</h3>
-        <p>Trykk på plassen i kartet, dra kortet opp og velg «Meld en feil». Er det tidene som er feil, kan du legge ved et bilde av skiltet. Vi ser over meldingen før kartet endres for alle.</p>
+        <p>Trykk på plassen i kartet, dra kortet opp og velg «Meld en feil». Ser du ikke plassen, velger du «All parkering» øverst på kartet først. Er tidene feil, legger du inn tidene fra skiltet. Tar du bilde av skiltet, kan appen lese dem for deg. Vi ser over meldingen før kartet endres for alle. Gjelder det en ladeplass, skriver du til oss.</p>
         <h3>Hvordan foreslår jeg en plass som mangler?</h3>
         <p>Hold en finger på kartet der plassen er. Du kan også dra opp kortet nederst og velge «Foreslå en plass». Tar du bilde av skiltet, leser appen tidene på telefonen. Bildet sendes ikke før du trykker «Send».</p>
         <h3>Hvor kommer dataene fra?</h3>
         <p>Fra Oslo kommunes åpne data om gateparkering (Bymiljøetaten). Appen henter endringer én gang i døgnet. Noen plasser er rettet etter skiltet eller kommunens forskrift. Da står det på siden for plassen.</p>
+        <h3>Hva gjør «Nå» og «Gratis» øverst på kartet?</h3>
+        <p>Med «Nå» velger du når du kommer, og hvor lenge du skal stå. Da viser kartet hva som gjelder hele den tiden. Med «Gratis» ved siden av (er det lite plass, ser du bare en grønn P) velger du hva kartet viser: «All parkering», «Gratis», «Alltid gratis» eller «Lading». Kartet starter alltid med plassene som er gratis nå.</p>
+        <h3>Viser appen om en plass er ledig?</h3>
+        <p>Nei. Den viser hvor det er lov å stå, og omtrent hva det koster. Den vet ikke om noen står der.</p>
         <h3>Hvorfor viser kartet ingen plasser?</h3>
-        <p>Prøv å zoome inn. Første gang du åpner appen, må telefonen også ha nett for å hente plassene. Etterpå virker de uten nett. Du kan hente alt på nytt med «Oppdater nå» i Innstillinger i appen.</p>
+        <p>Kartet viser bare plasser som er gratis, til du velger «All parkering» øverst. Prøv også å zoome inn. Første gang du åpner appen, må telefonen ha nett for å hente plassene. Etterpå virker de uten nett. Du kan hente alt på nytt med «Oppdater nå» i Innstillinger i appen (tannhjulet øverst på kartet).</p>
+        <h3>Hvorfor mangler plasser i noen trikkegater?</h3>
+        <p>Fra 5. januar til 31. mars 2027 er det midlertidig parkeringsforbud i noen trikkegater. I den tiden viser ikke appen avgiftsplassene der, selv om noen av dem kan brukes på dagtid. Se strekningene på siden om <a href="nar-er-parkering-gratis-i-oslo.html">når det er gratis å parkere i Oslo</a>.</p>
         <h3>Hvorfor finner ikke appen hvor jeg er?</h3>
         <p>Åpne Innstillinger på iPhonen, og velg Apper, Parkering Oslo og Sted. Velg «Når appen er i bruk», og slå på «Nøyaktig posisjon».</p>
     </section>
@@ -88,19 +94,25 @@
     <section>
         <h2>Når du har parkert</h2>
         <h3>Hvordan får jeg en påminnelse før tiden er ute?</h3>
-        <p>Trykk «Parker her» når bilen står. Slutter plassen å være gratis, minner appen deg på det i tide. Hvor lenge før, velger du under «Påminn meg» i Innstillinger i appen. Har skiltet en lengste parkeringstid, velger du den under «Tidsgrense» på siden for bilen.</p>
+        <p>Trykk «Parker her» når bilen står. Vet appen når plassen slutter å være gratis, eller hvor lenge du kan stå, minner den deg på det i tide. Hvor lenge før, velger du under «Påminn meg» i Innstillinger i appen. Du kan også velge tiden selv, fra skiltet, under «Tidsgrense» på siden for bilen.</p>
         <h3>Hvorfor fikk jeg ingen påminnelse?</h3>
-        <p>Sjekk at varsler er slått på: Åpne Innstillinger på iPhonen, og velg Apper, Parkering Oslo og Varslinger. Appen kan bare minne deg på tiden når den vet når plassen slutter å være gratis, eller når du har valgt en tidsgrense.</p>
+        <p>Sjekk at varsler er slått på: Åpne Innstillinger på iPhonen, og velg Apper, Parkering Oslo og Varslinger. Appen kan bare minne deg når den vet når tiden er ute, eller når du har valgt en tidsgrense. Har du betalt på automaten eller i en annen app, vet ikke Parkering Oslo når den tiden går ut.</p>
         <h3>Hvordan finner jeg bilen igjen?</h3>
         <p>Trykk «Gå til bilen» nederst på kartet, og velg Apple Kart eller Google Maps. Der får du veien dit.</p>
     </section>
 
     <section>
-        <h2>Pris og kort</h2>
+        <h2>Pris, lading og kort</h2>
         <h3>Hva koster det å parkere?</h3>
-        <p>På plassene med avgift viser appen et prisanslag etter Oslo kommunes priser for 2026. Hva du betaler, ser du på automaten eller i appen du betaler med. Du kan ikke betale for parkering i Parkering Oslo.</p>
+        <p>På plassene med avgift viser appen et prisanslag etter Oslo kommunes priser. Prisene for både 2026 og 2027 er med. Appen bruker prisene for det året du skal parkere. Hva du betaler, ser du på automaten eller i appen du betaler med. Du kan ikke betale for parkering i Parkering Oslo.</p>
+        <h3>Hvorfor står det en pris for Bil i Oslo og en for EasyPark?</h3>
+        <p>Det er to apper du kan betale i. Bil i Oslo er appen til Oslo kommune. I EasyPark kommer det vanligvis et gebyr i tillegg når du ikke har abonnement, og det er regnet med. Begge prisene er anslag. De gjelder tiden du har valgt øverst på kartet, eller én time hvis du ikke har valgt. Står det «se easypark.com», har appen ikke et sikkert tall å vise.</p>
+        <h3>Hvordan finner jeg en ladeplass?</h3>
+        <p>Trykk på «Gratis» øverst på kartet, og velg «Lading». Da viser kartet kommunens ladeplasser. Trykk på en av dem for å se et anslag på hva parkering og strøm koster. Står det «se Bil i Oslo» i stedet, finner du prisen der. Plassene er bare for biler som lader, og du betaler i Bil i Oslo. Appen vet ikke om en lader er opptatt eller ute av drift.</p>
         <h3>Jeg har elbil, beboerkort eller HC-kort. Hva gjør jeg?</h3>
-        <p>Velg det under «Bil og kort» i Innstillinger i appen. Da regner appen med det som gjelder for deg. Valget lagres bare på telefonen.</p>
+        <p>Velg det under «Bil og kort» i Innstillinger i appen. Da regner appen med det som gjelder for deg. Elbiler har lavere priser, og plassene der du ikke betaler avgift, blir gratis på kartet. Valget lagres bare på telefonen.</p>
+        <h3>Hvor lenge kan jeg stå med HC-kort, el-varebil eller hydrogenbil?</h3>
+        <p>Du betaler ikke avgift på kommunens avgiftsplasser, men tiden på skiltet gjelder likevel. Med HC-kort kan du stå opptil dobbelt så lenge som skiltet sier, der grensen er 30 minutter eller mer. Velg bilen eller kortet under «Bil og kort», så viser appen hvor lenge du kan stå. På ladeplassene gjelder andre regler.</p>
     </section>
 
     <section>
